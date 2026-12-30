@@ -118,10 +118,9 @@ const themes = [
 
     <section class="panel">
       <h2>Contact et retours</h2>
-      <p>Vous avez trouvé un bug, une suggestion, ou simplement un avis à partager ? Rejoignez la communauté :</p>
+      <p>Vous avez une suggestion ou un avis à partager ? Rejoignez la communauté :</p>
       <div class="actions">
         <RouterLink to="/communaute" class="btn btn-secondary btn-sm"><Users :size="16" /> Communauté</RouterLink>
-        <a href="https://www.reddit.com/r/geopinpoint/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">r/geopinpoint</a>
       </div>
       <p class="muted small">GeoPinpoint est un projet personnel gratuit, sans publicité ni financement externe.</p>
     </section>
