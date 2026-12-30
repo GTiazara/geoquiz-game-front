@@ -216,7 +216,6 @@ onBeforeUnmount(() => {
                 <RouterLink to="/a-propos" @click="helpMenuOpen = false">À propos</RouterLink>
                 <RouterLink to="/communaute" @click="helpMenuOpen = false">Communauté</RouterLink>
                 <a href="https://play.google.com/store/apps/details?id=com.skippylab.geopinpoint.twa" target="_blank" rel="noopener noreferrer">App mobile ↗</a>
-                <a href="https://www.reddit.com/r/geopinpoint/" target="_blank" rel="noopener noreferrer">Aide et retours sur Reddit ↗</a>
                 <small>Entrée / Espace : valider ou passer à la question suivante. Échap : fermer un panneau.</small>
               </div>
             </div>
